@@ -1,0 +1,17 @@
+package.xml
+setup.cfg
+setup.py
+pubpackage/__init__.py
+pubpackage/client.py
+pubpackage/gui.py
+pubpackage/publish.py
+pubpackage/serv.py
+pubpackage/subs.py
+pubpackage.egg-info/PKG-INFO
+pubpackage.egg-info/SOURCES.txt
+pubpackage.egg-info/dependency_links.txt
+pubpackage.egg-info/entry_points.txt
+pubpackage.egg-info/requires.txt
+pubpackage.egg-info/top_level.txt
+pubpackage.egg-info/zip-safe
+resource/pubpackage

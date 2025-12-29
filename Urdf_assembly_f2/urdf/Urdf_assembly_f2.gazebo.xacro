@@ -1,0 +1,137 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Gazebo-specific properties and plugins -->
+  
+  <!-- Differential Drive Plugin for Mobile Base -->
+  <gazebo>
+    <plugin filename="gz-sim-diff-drive-system" name="gz::sim::systems::DiffDrive">
+      <left_joint>Left_wheel_Joint</left_joint>
+      <right_joint>Right_wheel_Joint</right_joint>
+      <wheel_separation>0.4</wheel_separation> <!-- Adjust based on your robot -->
+      <wheel_radius>0.05</wheel_radius> <!-- Adjust based on your robot -->
+      <odom_publish_frequency>50</odom_publish_frequency>
+      <topic>cmd_vel</topic>
+      <odom_topic>odom</odom_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_link</child_frame_id>
+    </plugin>
+  </gazebo>
+
+  <!-- Joint State Publisher -->
+  <gazebo>
+    <plugin filename="gz-sim-joint-state-publisher-system" 
+            name="gz::sim::systems::JointStatePublisher">
+      <topic>joint_states</topic>
+    </plugin>
+  </gazebo>
+
+  <!-- Pose Publisher (for odometry) -->
+  <gazebo>
+    <plugin filename="gz-sim-pose-publisher-system"
+            name="gz::sim::systems::PosePublisher">
+      <publish_link_pose>true</publish_link_pose>
+      <publish_sensor_pose>false</publish_sensor_pose>
+      <publish_collision_pose>false</publish_collision_pose>
+      <publish_visual_pose>false</publish_visual_pose>
+      <publish_nested_model_pose>false</publish_nested_model_pose>
+      <use_pose_vector_msg>true</use_pose_vector_msg>
+      <static_publisher>true</static_publisher>
+      <static_update_frequency>1</static_update_frequency>
+    </plugin>
+  </gazebo>
+
+  <!-- IMU Sensor (optional) -->
+  <gazebo reference="base_link">
+    <sensor name="imu_sensor" type="imu">
+      <always_on>1</always_on>
+      <update_rate>100</update_rate>
+      <visualize>true</visualize>
+      <topic>imu</topic>
+    </sensor>
+  </gazebo>
+
+  <!-- Material/Color Properties for Gazebo -->
+  <gazebo reference="base_link">
+    <material>Gazebo/Grey</material>
+  </gazebo>
+
+  <gazebo reference="Left_wheel_Link">
+    <material>Gazebo/Black</material>
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+    <kp>1000000.0</kp>
+    <kd>100.0</kd>
+    <minDepth>0.001</minDepth>
+    <maxVel>1.0</maxVel>
+  </gazebo>
+
+  <gazebo reference="Right_wheel_Link">
+    <material>Gazebo/Black</material>
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+    <kp>1000000.0</kp>
+    <kd>100.0</kd>
+    <minDepth>0.001</minDepth>
+    <maxVel>1.0</maxVel>
+  </gazebo>
+
+  <!-- Arm Links -->
+  <gazebo reference="Arm_base_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="1st_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="2nd_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="3rd_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="4th_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="5th_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="6th_Link">
+    <material>Gazebo/Orange</material>
+  </gazebo>
+
+  <gazebo reference="GripperL_Link">
+    <material>Gazebo/Grey</material>
+  </gazebo>
+
+  <gazebo reference="GripperR_Link">
+    <material>Gazebo/Grey</material>
+  </gazebo>
+
+  <!-- Caster Wheels -->
+  <gazebo reference="Caster_top_Link">
+    <material>Gazebo/Grey</material>
+  </gazebo>
+
+  <gazebo reference="Caster_bottom_Link">
+    <material>Gazebo/Grey</material>
+  </gazebo>
+
+  <gazebo reference="Casterwheel_top_Link">
+    <material>Gazebo/Black</material>
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+  </gazebo>
+
+  <gazebo reference="Casterwheel_bottom_Link">
+    <material>Gazebo/Black</material>
+    <mu1>0.0</mu1>
+    <mu2>0.0</mu2>
+  </gazebo>
+
+</robot>

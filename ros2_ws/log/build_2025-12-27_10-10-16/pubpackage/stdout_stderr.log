@@ -1,0 +1,31 @@
+running egg_info
+writing ../../build/pubpackage/pubpackage.egg-info/PKG-INFO
+writing dependency_links to ../../build/pubpackage/pubpackage.egg-info/dependency_links.txt
+writing entry points to ../../build/pubpackage/pubpackage.egg-info/entry_points.txt
+writing requirements to ../../build/pubpackage/pubpackage.egg-info/requires.txt
+writing top-level names to ../../build/pubpackage/pubpackage.egg-info/top_level.txt
+reading manifest file '../../build/pubpackage/pubpackage.egg-info/SOURCES.txt'
+writing manifest file '../../build/pubpackage/pubpackage.egg-info/SOURCES.txt'
+running build
+running build_py
+copying pubpackage/turtle_control.py -> /home/aadidev/ros2_ws/build/pubpackage/build/lib/pubpackage
+running install
+running install_lib
+copying /home/aadidev/ros2_ws/build/pubpackage/build/lib/pubpackage/turtle_control.py -> /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage
+byte-compiling /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage/turtle_control.py to turtle_control.cpython-310.pyc
+  File "/home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage/turtle_control.py", line 15
+    button_3=tk.Button(self.root,text='up',command=moveup().pack()
+                      ^
+SyntaxError: '(' was never closed
+
+running install_data
+running install_egg_info
+removing '/home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/pubpackage/pubpackage.egg-info to /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage-0.0.0-py3.10.egg-info
+running install_scripts
+Installing client script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+Installing gui script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+Installing listener script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+Installing server script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+Installing talker script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+writing list of installed files to '/home/aadidev/ros2_ws/build/pubpackage/install.log'

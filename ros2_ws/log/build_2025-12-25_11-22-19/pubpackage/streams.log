@@ -1,0 +1,31 @@
+[0.424s] Invoking command in '/home/aadidev/ros2_ws/src/pubpackage': PYTHONPATH=/home/aadidev/ros2_ws/build/pubpackage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pubpackage build --build-base /home/aadidev/ros2_ws/build/pubpackage/build install --record /home/aadidev/ros2_ws/build/pubpackage/install.log --single-version-externally-managed install_data
+[0.529s] running egg_info
+[0.529s] writing ../../build/pubpackage/pubpackage.egg-info/PKG-INFO
+[0.529s] writing dependency_links to ../../build/pubpackage/pubpackage.egg-info/dependency_links.txt
+[0.529s] writing entry points to ../../build/pubpackage/pubpackage.egg-info/entry_points.txt
+[0.530s] writing requirements to ../../build/pubpackage/pubpackage.egg-info/requires.txt
+[0.530s] writing top-level names to ../../build/pubpackage/pubpackage.egg-info/top_level.txt
+[0.530s] reading manifest file '../../build/pubpackage/pubpackage.egg-info/SOURCES.txt'
+[0.531s] writing manifest file '../../build/pubpackage/pubpackage.egg-info/SOURCES.txt'
+[0.531s] running build
+[0.531s] running build_py
+[0.531s] copying pubpackage/serv.py -> /home/aadidev/ros2_ws/build/pubpackage/build/lib/pubpackage
+[0.532s] copying pubpackage/gui.py -> /home/aadidev/ros2_ws/build/pubpackage/build/lib/pubpackage
+[0.532s] running install
+[0.532s] running install_lib
+[0.532s] copying /home/aadidev/ros2_ws/build/pubpackage/build/lib/pubpackage/serv.py -> /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage
+[0.532s] copying /home/aadidev/ros2_ws/build/pubpackage/build/lib/pubpackage/gui.py -> /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage
+[0.533s] byte-compiling /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage/serv.py to serv.cpython-310.pyc
+[0.533s] byte-compiling /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage/gui.py to gui.cpython-310.pyc
+[0.534s] running install_data
+[0.534s] running install_egg_info
+[0.535s] removing '/home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage-0.0.0-py3.10.egg-info' (and everything under it)
+[0.535s] Copying ../../build/pubpackage/pubpackage.egg-info to /home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages/pubpackage-0.0.0-py3.10.egg-info
+[0.535s] running install_scripts
+[0.545s] Installing client script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+[0.545s] Installing gui script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+[0.545s] Installing listener script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+[0.545s] Installing server script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+[0.545s] Installing talker script to /home/aadidev/ros2_ws/install/pubpackage/lib/pubpackage
+[0.545s] writing list of installed files to '/home/aadidev/ros2_ws/build/pubpackage/install.log'
+[0.558s] Invoked command in '/home/aadidev/ros2_ws/src/pubpackage' returned '0': PYTHONPATH=/home/aadidev/ros2_ws/build/pubpackage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aadidev/ros2_ws/install/pubpackage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pubpackage build --build-base /home/aadidev/ros2_ws/build/pubpackage/build install --record /home/aadidev/ros2_ws/build/pubpackage/install.log --single-version-externally-managed install_data

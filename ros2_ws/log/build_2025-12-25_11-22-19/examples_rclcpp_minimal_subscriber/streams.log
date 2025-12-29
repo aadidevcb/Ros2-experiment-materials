@@ -1,0 +1,54 @@
+[0.016s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --build /home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber -- -j5 -l5
+[0.057s] [35m[1mConsolidate compiler generated dependencies of target subscriber_lambda[0m
+[0.063s] [35m[1mConsolidate compiler generated dependencies of target subscriber_member_function[0m
+[0.064s] [35m[1mConsolidate compiler generated dependencies of target subscriber_member_function_with_topic_statistics[0m
+[0.065s] [35m[1mConsolidate compiler generated dependencies of target subscriber_member_function_with_type_adapter[0m
+[0.072s] [35m[1mConsolidate compiler generated dependencies of target subscriber_member_function_with_unique_network_flow_endpoints[0m
+[0.082s] [  8%] Built target subscriber_lambda
+[0.087s] [ 16%] Built target subscriber_member_function
+[0.087s] [ 25%] Built target subscriber_member_function_with_topic_statistics
+[0.088s] [ 33%] Built target subscriber_member_function_with_type_adapter
+[0.097s] [ 41%] Built target subscriber_member_function_with_unique_network_flow_endpoints
+[0.097s] [35m[1mConsolidate compiler generated dependencies of target subscriber_content_filtering[0m
+[0.097s] [35m[1mConsolidate compiler generated dependencies of target subscriber_not_composable[0m
+[0.104s] [35m[1mConsolidate compiler generated dependencies of target wait_set_subscriber[0m
+[0.105s] [35m[1mConsolidate compiler generated dependencies of target wait_set_subscriber_library[0m
+[0.107s] [ 50%] Built target subscriber_content_filtering
+[0.108s] [ 58%] Built target subscriber_not_composable
+[0.110s] [35m[1mConsolidate compiler generated dependencies of target static_wait_set_subscriber[0m
+[0.116s] [ 66%] Built target wait_set_subscriber
+[0.121s] [35m[1mConsolidate compiler generated dependencies of target time_triggered_wait_set_subscriber[0m
+[0.121s] [ 83%] Built target wait_set_subscriber_library
+[0.123s] [ 91%] Built target static_wait_set_subscriber
+[0.124s] [100%] Built target time_triggered_wait_set_subscriber
+[0.141s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --build /home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber -- -j5 -l5
+[0.142s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --install /home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber
+[0.149s] -- Install configuration: ""
+[0.149s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/wait_set_subscriber
+[0.149s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/static_wait_set_subscriber
+[0.149s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/time_triggered_wait_set_subscriber
+[0.149s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/libwait_set_subscriber_library.so
+[0.151s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_lambda
+[0.153s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function
+[0.153s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_topic_statistics
+[0.155s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_type_adapter
+[0.156s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_member_function_with_unique_network_flow_endpoints
+[0.156s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_not_composable
+[0.157s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/lib/examples_rclcpp_minimal_subscriber/subscriber_content_filtering
+[0.157s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_minimal_subscriber
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_minimal_subscriber
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/ament_prefix_path.sh
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/ament_prefix_path.dsv
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/path.sh
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/environment/path.dsv
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.bash
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.sh
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.zsh
+[0.158s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/local_setup.dsv
+[0.158s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/package.dsv
+[0.159s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/packages/examples_rclcpp_minimal_subscriber
+[0.159s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/ament_index/resource_index/rclcpp_components/examples_rclcpp_minimal_subscriber
+[0.159s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/cmake/examples_rclcpp_minimal_subscriberConfig.cmake
+[0.159s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/cmake/examples_rclcpp_minimal_subscriberConfig-version.cmake
+[0.159s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_minimal_subscriber/share/examples_rclcpp_minimal_subscriber/package.xml
+[0.293s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --install /home/aadidev/ros2_ws/build/examples_rclcpp_minimal_subscriber

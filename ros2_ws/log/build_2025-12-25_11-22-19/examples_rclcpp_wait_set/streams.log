@@ -1,0 +1,57 @@
+[0.025s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --build /home/aadidev/ros2_ws/build/examples_rclcpp_wait_set -- -j5 -l5
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target wait_set_listener[0m
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target wait_set_talker[0m
+[0.049s] [35m[1mConsolidate compiler generated dependencies of target listener[0m
+[0.056s] [35m[1mConsolidate compiler generated dependencies of target talker[0m
+[0.057s] [  8%] Built target wait_set_listener
+[0.059s] [ 16%] Built target wait_set_talker
+[0.060s] [ 25%] Built target listener
+[0.064s] [35m[1mConsolidate compiler generated dependencies of target wait_set[0m
+[0.066s] [ 33%] Built target talker
+[0.068s] [35m[1mConsolidate compiler generated dependencies of target static_wait_set[0m
+[0.069s] [35m[1mConsolidate compiler generated dependencies of target wait_set_topics_and_timer[0m
+[0.073s] [ 41%] Built target wait_set
+[0.076s] [35m[1mConsolidate compiler generated dependencies of target wait_set_random_order[0m
+[0.076s] [ 50%] Built target static_wait_set
+[0.078s] [35m[1mConsolidate compiler generated dependencies of target thread_safe_wait_set[0m
+[0.084s] [ 58%] Built target wait_set_topics_and_timer
+[0.086s] [35m[1mConsolidate compiler generated dependencies of target executor_random_order[0m
+[0.087s] [ 66%] Built target wait_set_random_order
+[0.087s] [ 75%] Built target thread_safe_wait_set
+[0.088s] [35m[1mConsolidate compiler generated dependencies of target wait_set_topics_with_different_rates[0m
+[0.093s] [35m[1mConsolidate compiler generated dependencies of target wait_set_composed[0m
+[0.096s] [ 83%] Built target wait_set_topics_with_different_rates
+[0.097s] [ 91%] Built target executor_random_order
+[0.100s] [100%] Built target wait_set_composed
+[0.293s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --build /home/aadidev/ros2_ws/build/examples_rclcpp_wait_set -- -j5 -l5
+[0.295s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_wait_set': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --install /home/aadidev/ros2_ws/build/examples_rclcpp_wait_set
+[0.299s] -- Install configuration: ""
+[0.300s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_talker
+[0.301s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_listener
+[0.301s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/libtalker.so
+[0.302s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/liblistener.so
+[0.303s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set
+[0.304s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/static_wait_set
+[0.305s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/thread_safe_wait_set
+[0.306s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_and_timer
+[0.307s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_random_order
+[0.308s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/executor_random_order
+[0.309s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_topics_with_different_rates
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/lib/examples_rclcpp_wait_set/wait_set_composed
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_wait_set
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_wait_set
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/ament_prefix_path.sh
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/ament_prefix_path.dsv
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/path.sh
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/environment/path.dsv
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.bash
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.sh
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.zsh
+[0.310s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/local_setup.dsv
+[0.310s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/package.dsv
+[0.311s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/packages/examples_rclcpp_wait_set
+[0.311s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/ament_index/resource_index/rclcpp_components/examples_rclcpp_wait_set
+[0.311s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/cmake/examples_rclcpp_wait_setConfig.cmake
+[0.311s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/cmake/examples_rclcpp_wait_setConfig-version.cmake
+[0.311s] -- Up-to-date: /home/aadidev/ros2_ws/install/examples_rclcpp_wait_set/share/examples_rclcpp_wait_set/package.xml
+[0.549s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_wait_set' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/aadidev/ros2_ws/install/pubpackage:/home/aadidev/ros2_ws/install/launch_testing_examples:/home/aadidev/ros2_ws/install/examples_rclpy_pointcloud_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_subscriber:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_service:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_publisher:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_client:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_server:/home/aadidev/ros2_ws/install/examples_rclpy_minimal_action_client:/home/aadidev/ros2_ws/install/examples_rclpy_guard_conditions:/home/aadidev/ros2_ws/install/examples_rclpy_executors:/opt/ros/humble /usr/bin/cmake --install /home/aadidev/ros2_ws/build/examples_rclcpp_wait_set

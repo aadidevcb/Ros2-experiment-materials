@@ -1,0 +1,26 @@
+running develop
+running egg_info
+creating pubpackage.egg-info
+writing pubpackage.egg-info/PKG-INFO
+writing dependency_links to pubpackage.egg-info/dependency_links.txt
+writing entry points to pubpackage.egg-info/entry_points.txt
+writing requirements to pubpackage.egg-info/requires.txt
+writing top-level names to pubpackage.egg-info/top_level.txt
+writing manifest file 'pubpackage.egg-info/SOURCES.txt'
+reading manifest file 'pubpackage.egg-info/SOURCES.txt'
+writing manifest file 'pubpackage.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/python3.10/site-packages/pubpackage.egg-link (link to .)
+Installing client script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+Installing gui script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+Installing listener script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+Installing server script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+Installing talker script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+
+Installed /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage
+running symlink_data
+creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index
+creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index/resource_index
+creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index/resource_index/packages
+symbolically linking /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/resource/pubpackage -> /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index/resource_index/packages
+symbolically linking /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/package.xml -> /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/pubpackage

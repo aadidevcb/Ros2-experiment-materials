@@ -1,0 +1,26 @@
+[0.703s] Invoking command in '/home/aadidev/ros2_ws/src/examples/rclpy/executors': PYTHONPATH=/home/aadidev/ros2_ws/build/examples_rclpy_executors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/examples_rclpy_executors build --build-base /home/aadidev/ros2_ws/build/examples_rclpy_executors/build install --record /home/aadidev/ros2_ws/build/examples_rclpy_executors/install.log --single-version-externally-managed install_data
+[0.851s] running egg_info
+[0.851s] writing ../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/PKG-INFO
+[0.851s] writing dependency_links to ../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/dependency_links.txt
+[0.851s] writing entry points to ../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/entry_points.txt
+[0.851s] writing requirements to ../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/requires.txt
+[0.851s] writing top-level names to ../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/top_level.txt
+[0.853s] reading manifest file '../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/SOURCES.txt'
+[0.853s] writing manifest file '../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info/SOURCES.txt'
+[0.853s] running build
+[0.853s] running build_py
+[0.854s] running install
+[0.854s] running install_lib
+[0.855s] running install_data
+[0.855s] running install_egg_info
+[0.857s] removing '/home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages/examples_rclpy_executors-0.15.5-py3.10.egg-info' (and everything under it)
+[0.857s] Copying ../../../../build/examples_rclpy_executors/examples_rclpy_executors.egg-info to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages/examples_rclpy_executors-0.15.5-py3.10.egg-info
+[0.857s] running install_scripts
+[0.867s] Installing callback_group script to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[0.868s] Installing composed script to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[0.868s] Installing custom_callback_group script to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[0.868s] Installing custom_executor script to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[0.868s] Installing listener script to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[0.868s] Installing talker script to /home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/examples_rclpy_executors
+[0.868s] writing list of installed files to '/home/aadidev/ros2_ws/build/examples_rclpy_executors/install.log'
+[0.905s] Invoked command in '/home/aadidev/ros2_ws/src/examples/rclpy/executors' returned '0': PYTHONPATH=/home/aadidev/ros2_ws/build/examples_rclpy_executors/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aadidev/ros2_ws/install/examples_rclpy_executors/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../../build/examples_rclpy_executors build --build-base /home/aadidev/ros2_ws/build/examples_rclpy_executors/build install --record /home/aadidev/ros2_ws/build/examples_rclpy_executors/install.log --single-version-externally-managed install_data

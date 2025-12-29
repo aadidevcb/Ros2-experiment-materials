@@ -1,0 +1,8 @@
+[console_scripts]
+client = pubpackage.client:main
+gui = pubpackage.gui:main
+listener = pubpackage.subs:main
+server = pubpackage.serv:main
+talker = pubpackage.publish:main
+turtlegui = pubpackage.turtle_control:main
+

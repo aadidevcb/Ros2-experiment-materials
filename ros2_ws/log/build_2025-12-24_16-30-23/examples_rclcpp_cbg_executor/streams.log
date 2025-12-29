@@ -1,0 +1,90 @@
+[0.014s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aadidev/ros2_ws/src/examples/rclcpp/executors/cbg_executor -DCMAKE_INSTALL_PREFIX=/home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor
+[0.059s] -- The C compiler identification is GNU 11.4.0
+[0.097s] -- The CXX compiler identification is GNU 11.4.0
+[0.098s] -- Detecting C compiler ABI info
+[0.142s] -- Detecting C compiler ABI info - done
+[0.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.147s] -- Detecting C compile features
+[0.149s] -- Detecting C compile features - done
+[0.149s] -- Detecting CXX compiler ABI info
+[0.191s] -- Detecting CXX compiler ABI info - done
+[0.195s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.195s] -- Detecting CXX compile features
+[0.195s] -- Detecting CXX compile features - done
+[0.197s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.277s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.337s] -- Found rclcpp: 16.0.16 (/opt/ros/humble/share/rclcpp/cmake)
+[0.364s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.367s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.373s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.383s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.393s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.420s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.421s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.476s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.492s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.516s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.521s] -- Looking for pthread.h
+[0.571s] -- Looking for pthread.h - found
+[0.571s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.609s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.610s] -- Found Threads: TRUE  
+[0.643s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.687s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.689s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.690s] -- Configured cppcheck include dirs: /home/aadidev/ros2_ws/src/examples/rclcpp/executors/cbg_executor/include
+[0.690s] -- Configured cppcheck exclude dirs and/or files: 
+[0.691s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.691s] -- Configured cpplint exclude dirs and/or files: 
+[0.691s] -- Added test 'lint_cmake' to check CMake code style
+[0.692s] -- Added test 'uncrustify' to check C / C++ code style
+[0.692s] -- Configured uncrustify additional arguments: 
+[0.692s] -- Added test 'xmllint' to check XML markup files
+[0.694s] -- Configuring done
+[0.700s] -- Generating done
+[0.703s] -- Build files have been written to: /home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor
+[0.709s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/aadidev/ros2_ws/src/examples/rclcpp/executors/cbg_executor -DCMAKE_INSTALL_PREFIX=/home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor
+[0.709s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor -- -j5 -l5
+[0.761s] [ 10%] [32mBuilding CXX object CMakeFiles/pong.dir/src/pong.cpp.o[0m
+[0.761s] [ 20%] [32mBuilding CXX object CMakeFiles/ping_pong.dir/src/ping_pong.cpp.o[0m
+[0.761s] [ 30%] [32mBuilding CXX object CMakeFiles/ping.dir/src/ping.cpp.o[0m
+[0.765s] [ 40%] [32mBuilding CXX object CMakeFiles/ping.dir/src/examples_rclcpp_cbg_executor/ping_node.cpp.o[0m
+[0.801s] [ 50%] [32mBuilding CXX object CMakeFiles/pong.dir/src/examples_rclcpp_cbg_executor/pong_node.cpp.o[0m
+[5.899s] [ 60%] [32mBuilding CXX object CMakeFiles/ping_pong.dir/src/examples_rclcpp_cbg_executor/ping_node.cpp.o[0m
+[6.756s] [ 70%] [32mBuilding CXX object CMakeFiles/ping_pong.dir/src/examples_rclcpp_cbg_executor/pong_node.cpp.o[0m
+[13.834s] [ 80%] [32m[1mLinking CXX executable pong[0m
+[15.843s] [ 90%] [32m[1mLinking CXX executable ping[0m
+[15.848s] [ 90%] Built target pong
+[18.118s] [ 90%] Built target ping
+[34.370s] [100%] [32m[1mLinking CXX executable ping_pong[0m
+[34.824s] [100%] Built target ping_pong
+[34.872s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor -- -j5 -l5
+[34.874s] Invoking command in '/home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor
+[34.879s] -- Install configuration: ""
+[34.879s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/lib/examples_rclcpp_cbg_executor/ping
+[34.887s] -- Set runtime path of "/home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/lib/examples_rclcpp_cbg_executor/ping" to ""
+[34.887s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/lib/examples_rclcpp_cbg_executor/pong
+[34.894s] -- Set runtime path of "/home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/lib/examples_rclcpp_cbg_executor/pong" to ""
+[34.894s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/lib/examples_rclcpp_cbg_executor/ping_pong
+[34.896s] -- Set runtime path of "/home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/lib/examples_rclcpp_cbg_executor/ping_pong" to ""
+[34.896s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/include
+[34.897s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/include/examples_rclcpp_cbg_executor
+[34.897s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/include/examples_rclcpp_cbg_executor/pong_node.hpp
+[34.898s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/include/examples_rclcpp_cbg_executor/ping_node.hpp
+[34.899s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/ament_index/resource_index/package_run_dependencies/examples_rclcpp_cbg_executor
+[34.900s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/ament_index/resource_index/parent_prefix_path/examples_rclcpp_cbg_executor
+[34.900s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/environment/ament_prefix_path.sh
+[34.900s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/environment/ament_prefix_path.dsv
+[34.901s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/environment/path.sh
+[34.901s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/environment/path.dsv
+[34.902s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/local_setup.bash
+[34.902s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/local_setup.sh
+[34.902s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/local_setup.zsh
+[34.903s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/local_setup.dsv
+[34.903s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/package.dsv
+[34.904s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/ament_index/resource_index/packages/examples_rclcpp_cbg_executor
+[34.904s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/cmake/ament_cmake_export_dependencies-extras.cmake
+[34.905s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/cmake/examples_rclcpp_cbg_executorConfig.cmake
+[34.905s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/cmake/examples_rclcpp_cbg_executorConfig-version.cmake
+[34.905s] -- Installing: /home/aadidev/ros2_ws/install/examples_rclcpp_cbg_executor/share/examples_rclcpp_cbg_executor/package.xml
+[34.912s] Invoked command in '/home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/aadidev/ros2_ws/build/examples_rclcpp_cbg_executor

@@ -1,0 +1,28 @@
+[0.270s] Invoking command in '/home/aadidev/ros2_ws/src/pubpackage/build/pubpackage': PYTHONPATH=/home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/build --no-deps symlink_data
+[0.379s] running develop
+[0.449s] running egg_info
+[0.449s] creating pubpackage.egg-info
+[0.449s] writing pubpackage.egg-info/PKG-INFO
+[0.449s] writing dependency_links to pubpackage.egg-info/dependency_links.txt
+[0.449s] writing entry points to pubpackage.egg-info/entry_points.txt
+[0.449s] writing requirements to pubpackage.egg-info/requires.txt
+[0.449s] writing top-level names to pubpackage.egg-info/top_level.txt
+[0.450s] writing manifest file 'pubpackage.egg-info/SOURCES.txt'
+[0.450s] reading manifest file 'pubpackage.egg-info/SOURCES.txt'
+[0.450s] writing manifest file 'pubpackage.egg-info/SOURCES.txt'
+[0.451s] running build_ext
+[0.451s] Creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/python3.10/site-packages/pubpackage.egg-link (link to .)
+[0.452s] Installing client script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+[0.452s] Installing gui script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+[0.452s] Installing listener script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+[0.452s] Installing server script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+[0.452s] Installing talker script to /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/pubpackage
+[0.452s] 
+[0.452s] Installed /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage
+[0.452s] running symlink_data
+[0.452s] creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index
+[0.452s] creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index/resource_index
+[0.452s] creating /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index/resource_index/packages
+[0.452s] symbolically linking /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/resource/pubpackage -> /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/ament_index/resource_index/packages
+[0.452s] symbolically linking /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/package.xml -> /home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/share/pubpackage
+[0.464s] Invoked command in '/home/aadidev/ros2_ws/src/pubpackage/build/pubpackage' returned '0': PYTHONPATH=/home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/aadidev/ros2_ws/src/pubpackage/install/pubpackage/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/aadidev/ros2_ws/src/pubpackage/build/pubpackage/build --no-deps symlink_data
